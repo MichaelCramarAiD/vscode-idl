@@ -114,7 +114,7 @@
     "zone.js": "0.16.1"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "21.1.5",
+    "@angular-devkit/build-angular": "22.3.2",
     "@angular-devkit/core": "21.1.5",
     "@angular-devkit/schematics": "21.1.5",
     "@angular-eslint/eslint-plugin": "21.2.0",
@@ -147,7 +147,7 @@
     "@ngxs/devtools-plugin": "^21.0.0",
     "@ngxs/logger-plugin": "^21.0.0",
     "@ngxs/store": "^21.0.0",
-    "@nx/angular": "22.6.0",
+    "@nx/angular": "24.2.1",
     "@nx/cypress": "22.6.0",
     "@nx/esbuild": "22.6.0",
     "@nx/eslint": "22.6.0",
@@ -156,7 +156,7 @@
     "@nx/js": "22.6.0",
     "@nx/node": "22.6.0",
     "@nx/web": "22.6.0",
-    "@nx/webpack": "22.6.0",
+    "@nx/webpack": "24.2.1",
     "@nx/workspace": "22.6.0",
     "@schematics/angular": "21.1.5",
     "@svgr/webpack": "^8.0.1",
